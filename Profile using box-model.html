@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header{
+            width: 100%;
+            text-align: center;
+            padding: 20px;                 
+            background: linear-gradient(135deg, #113062, #6f85c5);
+            color: white;
+        }
+
+        .name{
+            font-size: 40px;
+        }
+        nav a{
+            color: #c2cbf0;
+            margin: 0 30px;                
+            padding: 10px 15px;            
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 25px;
+            display: inline-block;
+        }
+
+        nav a:hover{
+            color: black;
+            text-decoration: underline;
+        }
+        section{
+            background-color: white;
+            width: 80%;
+            margin: 30px auto;             
+            padding: 30px;                 
+            border: 2px solid #e0e0e0;     
+            border-radius: 10px;
+            box-shadow: 0 12px 12px rgba(0,0,0,0.08);
+        }
+        #about{
+            line-height: 1.8;
+        }
+
+        #about p{
+            font-size: 20px;
+            margin-bottom: 16px;
+        }
+        li{
+            font-size: 20px;
+            line-height: 40px;
+            margin-left: 40px;
+        }
+        #projects p{
+            font-size: 20px;
+            line-height: 40px;
+        }
+        #contact{
+            line-height: 40px;
+            font-size: 20px;
+        }
+        h3{
+            text-decoration: underline;
+            line-height: 40px;
+            margin-top: 20px;
+        }
+        table{
+            width: 100%;
+            margin-top: 20px;
+            
+        }
+
+        th{
+            background-color: #8c8e9755;
+            padding: 20px;
+        }
+
+        td{
+            padding: 20px 20px;
+            border: 1px solid #ccc;
+        }
+        footer{
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+            background-color: #f0f0f0;
+            border-top: 2px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="name">Deekshitha Baindla</h1><br>
+        <p>Aspiring Web  Developer & Engineering Student </p><br><br>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+    </nav>
+    </header>
+    <section id="about">
+        <h1>About Me</h1>
+        <article>
+            <!-- <img src="./deekshitha pic.png" alt=""> -->
+        <p>
+            I am a dedicated and enthusiastic web development intern with a strong
+            foundation in front-end technologies and a keen interest in building
+            well-structured, accessible, and visually appealing web applications.
+            I believe that clean code and proper structure play a vital role in
+            creating efficient and user-friendly websites.
+            <p>
+            My learning journey in web development began with understanding the
+            fundamentals of HTML and CSS, where I gained knowledge of semantic
+            elements, responsive design principles, and modern layout techniques
+            such as Flexbox and CSS Grid. I continuously practice these concepts
+            to improve the quality and performance of my web pages.
+            </p>
+            <p>
+            Along with front-end development, I have basic experience in JavaScript
+            and Python, which has helped me understand programming logic, problem
+            solving, and dynamic behavior in applications. I enjoy exploring how
+            different technologies work together to create complete web solutions.
+            As a learner, I am highly motivated to enhance my skills through
+            internships, real-world projects, and continuous self-study. I am
+            always open to feedback and eager to adapt to new tools, frameworks,
+            and industry best practices. My goal is to grow as a professional
+            developer and contribute meaningfully to innovative and impactful
+            projects.
+            </p>
+        </article>
+</section>
+    <section id="skills">
+        <h1>Skills</h1>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Git&GitHub</li>
+                <li>Problem Solving</li>
+            </ul>
+    </section>
+    <section id="contact">
+        <h1>Contact me</h1>
+        <p>✉️Email: baindladeekshitha@gmail.com</p>
+        <p>📞Phone: 7013033441</p>
+        <p>📍Location : India</p>
+    </section>
+    <section id="education">
+        <h1>Education</h1>
+        <table border cellspacing ="0" cellpadding ="0">
+            <tr>
+                <th>COURSE</th>
+                <th>YEAR</th>
+                <th>INSTITUTE / COLLEGE</th>
+                <th>CGPA</th>
+            </tr>
+            <tr>
+                <td>B.Tech(ECE)</td>
+                <td>2021-2025</td>
+                <td>Matrusri engineering college</td>
+                <td>7.69</td>
+
+            </tr>
+            <tr>
+                <td>Intermidiate(M.P.C)</td>
+                <td>2019-2021</td>
+                <td>Siddartha Adharsha junior college</td>
+                <td>7.28</td>
+            </tr>
+            <tr>
+                <td>School</td>
+                <td>2018-2019</td>
+                <td>Z.P.H.S Malthummedha</td>
+                <td>9.7</td>
+            </tr>
+        </table>
+    </section>
+    <section id="projects">
+        <h1>Projects</h1>
+        <h3>Earthquake detector using arduino</h3>
+        <p>Designed a seismic activity detection system using Arduino sensors.Implemented real-time alert mechanisms for safety and preparedness.</p>
+        <h3>Mechatronic Design and Robust Control of an Artificial Ventilator</h3>
+        <p>Contributed to the design of a functional ventilator system using Arduino and Micro controllers.
+            Focused on robust mechatronic components and system reliability.</p>
+        <h3>Online Voting Platform</h3>
+        <p>
+            <b>Tech Stack:</b> HTML, CSS, JavaScript<br>
+            Developed a secure and responsive online voting interface using HTML, CSS, and JavaScript.
+            Implemented clean UI components with custom CSS for a smooth user experience.
+            Used JavaScript for form validation, interactive voting logic, and dynamic content updates.
+        </p>
+    </section>
+    <footer>
+        <p>Deekshitha Baindla.</p>
+    </footer>
+</body>
+</html>
